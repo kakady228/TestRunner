@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package>
+  <spec><sname>unit</sname></spec>
+  <tests>
+    <test_script>
+      <spec><sname>sync_debtor</sname></spec>
+      <items>
+        <exec_check>
+          <cmd>console-test.bat sync.sync_debtor</cmd>
+          <out>out.txt</out>
+        </exec_check>
+      </items>
+    </test_script>
+  </tests>
+</package>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package>
+  <spec><sname>srv</sname></spec>
+  <tests>
+    <link>unit\tests.itd.xml</link>
+    <link>api\tests.itd.xml</link>
+    <link>ui\tests.itd.xml</link>
+  </tests>
+</package>

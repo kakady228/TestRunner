@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test_script>
+  <spec><sname>std-admn</sname></spec>
+  <items>
+    <exec_check>
+      <cmd>lwbt.exe -b test.wbt.txt</cmd>
+      <out>out.txt</out>
+    </exec_check>
+  </items>
+</test_script>

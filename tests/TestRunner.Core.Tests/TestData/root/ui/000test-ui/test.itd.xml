@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test_script>
+  <spec><sname>000test-ui</sname></spec>
+  <safe_params>
+    <par><name>test_exe</name><value>wbt.exe</value></par>
+  </safe_params>
+  <items>
+    <exec_check>
+      <cmd>%test_exe% -b %test_dir%test.wbt.txt</cmd>
+      <out>out.txt</out>
+    </exec_check>
+    <check>test.icd</check>
+  </items>
+</test_script>

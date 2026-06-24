@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package>
+  <spec><sname>ui-cases</sname></spec>
+  <include>
+    <declarations_from>..\..\shared\declarations.itd.xml</declarations_from>
+  </include>
+  <tests>
+    <link>000test-ui\test.itd.xml</link>
+    <package>
+      <spec><sname>std</sname></spec>
+      <tests>
+        <link>std-admn\test.itd.xml</link>
+      </tests>
+    </package>
+  </tests>
+</package>

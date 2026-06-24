@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TestRunner.Abstractions/TestRunner.Abstractions.csproj" />
+    <Project Path="src/TestRunner.App/TestRunner.App.csproj" />
+    <Project Path="src/TestRunner.Core/TestRunner.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TestRunner.Core.Tests/TestRunner.Core.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<declarations>
+  <safe_params>
+    <par><name>backup_dir</name><value>data\backups\</value></par>
+  </safe_params>
+  <test_templates>
+    <template>
+      <name>prep_db</name>
+      <test>
+        <test_script>
+          <items>
+            <echo>prep db</echo>
+          </items>
+        </test_script>
+      </test>
+    </template>
+  </test_templates>
+</declarations>

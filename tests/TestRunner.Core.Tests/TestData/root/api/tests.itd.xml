@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package>
+  <spec><sname>api-case</sname></spec>
+  <include>
+    <declarations_from>..\..\shared\declarations.itd.xml</declarations_from>
+  </include>
+  <safe_params>
+    <par><name>test_exe</name><value>%test_dir%tools\curl-test.bat</value></par>
+  </safe_params>
+  <tests>
+    <test_script>
+      <spec><sname>get</sname></spec>
+      <items>
+        <exec_check>
+          <cmd>%test_exe% "--url=http://example.test/"</cmd>
+          <out>etps.get.txt</out>
+        </exec_check>
+      </items>
+    </test_script>
+  </tests>
+</package>
